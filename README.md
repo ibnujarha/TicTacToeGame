@@ -260,8 +260,8 @@ TicTacToeGame/
 
 ## Links
 
-* **GitHub Repository:** *(Paste your GitHub repository link here)*
-* **YouTube Demonstration:** *(Paste your YouTube demonstration link here)*
+* **GitHub Repository:** *(https://github.com/ibnujarha/TicTacToeGame)*
+* **YouTube Demonstration:** *(https://youtu.be/rClePN7ecbA)*
 
 ---
 
